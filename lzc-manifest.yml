@@ -8,8 +8,8 @@ application:
       backend: http://kindleear:8000/
 services:
   kindleear:
-    # upstream: kindleear/kindleear:3.5.3
-    image: registry.lazycat.cloud/czyt/kindleear/kindleear:e9d5a3a5fea3d8a1
+    # upstream: kindleear/kindleear:3.6.0
+    image: registry.lazycat.cloud/czyt/kindleear/kindleear:341e4eb46c40ef3c
     environment:
       - APP_ID=kindleear
       - APP_DOMAIN=https://${LAZYCAT_APP_DOMAIN}
